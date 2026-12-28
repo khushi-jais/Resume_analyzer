@@ -19,7 +19,7 @@ def read_resume(file_path):
 
 def analyze_resume(text):
     response = client.models.generate_content(
-        model="gemini-2.5-flash",
+        model="gemini-3.5-flash-lite",
         contents=f"""
 You are an expert ATS resume analyzer.
 
